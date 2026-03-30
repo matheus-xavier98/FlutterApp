@@ -47,18 +47,17 @@ void main() {
     });
     expect(soma, 68.0);
   });
-test('Calcular médias', () {
-   Map<String, double> medias = {};
+  test('Calcular médias', () {
+    Map<String, double> medias = {};
 
-   alunos.forEach((key, value) {
-     double soma = 0;
+    alunos.forEach((key, value) {
+      double soma = 0;
 
-     for (double nota in value) {
-       soma += nota;
-     }
-     medias[key] = soma / value.length;
-   });
-   expect(medias, {'Maria': 8.5, 'Carla': 8.5, 'Elena': 8.5, 'Luiza': 8.5});
- });
+      for (double nota in value) {
+        soma += nota;
+      }
+      medias[key] = soma / value.length;
+    });
+    expect(medias, {'Maria': 8.5, 'Carla': 8.5, 'Elena': 8.5, 'Luiza': 8.5});
+  });
 }
-
